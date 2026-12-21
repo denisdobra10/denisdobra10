@@ -16,7 +16,7 @@ I contribute to established enterprise platforms, with a focus on frontend archi
 
 At [doderasoft.com](https://www.doderasoft.com/), we build custom web applications and presentation websites for businesses. The [Website Design Catalogue](https://www.doderasoft.com/catalogue) is the quickest way to see our web design work: live demos for restaurants, clinics, shops, and local services, with designs we can adapt to a business.
 
-## What we're shipping
+## A few things we've built
 
 - **[doderminal](https://doderminal.com)** · A native macOS workspace for parallel coding agents. Each agent can work in its own Git worktree, and you can review diffs and manage pull requests without leaving the app.
 - **[InteliLang](https://intelilang.com)** · A shared project memory for decisions scattered across meetings, Slack, GitHub, and Jira. Answers link back to the source so the team can check what was actually decided.
