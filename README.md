@@ -1,25 +1,27 @@
-# 🚀 Full-Stack Developer | Frontend Engineer | Founder @ Skyline Bulls Technology & Dodera Software (US & Romania)
+# Denis Dobra
 
+**Full-stack product engineer · Founder of [Dodera Software](https://www.doderasoft.com/)**
 
-Hey, I’m Denis — a full-stack engineer and tech entrepreneur bridging software and drones across the U.S. and Europe.
+I build software for teams whose work doesn't fit an off-the-shelf tool. Frontend architecture is my specialty: I turn complex workflows into interfaces people can use every day, and I work across the API, testing, and deployment when that's what it takes to ship.
 
-I build cross-border projects that blend frontend engineering, AI, automation and promotes scalability and performance. I also perform certified drone services. My work spans enterprise SaaS, marketplaces, document platforms, dashboards and inspection systems — always with a focus on performance and modern UX.
+At Dodera, we build client software and ship products of our own. My client work spans SaaS dashboards, internal tools, and data-heavy operational workflows.
 
+## What we're shipping
 
-# What I do:
+- **[doderminal](https://doderminal.com)** · A native macOS workspace for parallel coding agents. Each agent can work in its own Git worktree, and you can review diffs and manage pull requests without leaving the app.
+- **[InteliLang](https://intelilang.com)** · A shared project memory for decisions scattered across meetings, Slack, GitHub, and Jira. Answers link back to the source so the team can check what was actually decided.
+- **[Pipstep](https://pipstep.app)** · Guided running for iPhone and Apple Watch, from a five-minute walk to training for a half marathon.
 
+## Code you can read
 
-🧠 Build advanced UIs with Vue 3/React, Nuxt/Next, Tailwind, Pinia, FormKit, component-driven architecture and other popular technology.
+- **[Dodera's Claude Code plugins](https://github.com/Dodera-Software/claude-plugins)** · Open-source tools for turning code into product videos and pull requests into audio briefings. Built with TypeScript and Remotion.
+- **[Laravel Restify API playground](https://github.com/BinarCode/laravel-restify/pull/706)** · My contribution to BinarCode's open-source Laravel API framework: an interactive playground for trying API requests from the docs. I also contributed to the [Rust release](https://github.com/BinarCode/laravel-restify-rust/pull/3).
+- **[vue-stepper](https://github.com/Dodera-Software/vue-stepper)** · A headless Vue 3 component for building multi-step forms without inheriting someone else's UI.
 
-🔁 Automate workflows using Make, OpenAI, and custom backend logic (Laravel, REST APIs)
+## What I work with
 
-✈️ Conduct FAA Part 107-certified drone missions: inspections, mapping, 3D capture, light shows, and more
+**Web:** TypeScript, Vue / Nuxt, React / Next.js, Tailwind CSS  
+**Backend and delivery:** PHP / Laravel, REST APIs, PostgreSQL, Docker, GitHub Actions  
+**Products and tooling:** Swift for Apple platforms; AI workflows with source citations and human review where they matter
 
-🧩 Design scalable platforms for real estate, construction, and data-intensive operations
-
-🇺🇸 🇷🇴 Operate in both Romania and the U.S. — building tech that moves fast and scales globally
-
-Currently focused on launching smart tools for service marketplaces, document systems, and AI-powered SaaS products. Passionate about building products that are modern, elegant, and extremely useful.
-
-
-# Let’s connect — I'm always up for shipping great ideas.
+If you're building a product with complex workflows and want a hands-on engineering partner, [let's talk](mailto:office@doderasoft.com).
