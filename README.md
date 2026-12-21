@@ -31,8 +31,10 @@ At [doderasoft.com](https://www.doderasoft.com/), we build custom web applicatio
 
 ## What I work with
 
-**Web:** TypeScript, Vue / Nuxt, React / Next.js, Tailwind CSS  
-**Backend and delivery:** PHP / Laravel, REST APIs, PostgreSQL, Docker, GitHub Actions  
-**Products and tooling:** Swift for Apple platforms; AI workflows with source citations and human review where they matter
+- **Frontend:** TypeScript, JavaScript, Vue 3 / Nuxt, React / Next.js, Astro, Vite, Tailwind CSS and Pinia. I build component systems, complex forms, dashboards and data grids with FormKit, AG Grid and ECharts.
+- **Backend and data:** PHP / Laravel, Node.js, REST and JSON:API, PostgreSQL, MySQL, SQL Server, Redis and Drizzle ORM. My work includes multi-tenant apps, background jobs, real-time updates and integrations with Stripe and third-party APIs.
+- **Infrastructure and delivery:** AWS (including S3), Laravel Forge, Docker and Docker Compose, Linux, Nginx, Cloudflare and Coolify. I use Git and GitHub Actions for CI/CD across staging and production.
+- **Testing and monitoring:** Playwright, Cypress, Vitest, Pest and PHPUnit for browser and application tests; PHPStan / Larastan for static analysis; PostHog and Laravel Nightwatch for analytics and monitoring.
+- **Native apps, tooling and AI:** Swift for Apple platforms; Rust for open-source tooling; Anthropic and OpenAI APIs, Claude Code plugins and MCP integrations.
 
 If you're building a product with complex workflows and want a hands-on engineering partner, [let's talk](mailto:office@doderasoft.com).
